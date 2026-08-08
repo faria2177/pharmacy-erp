@@ -1,0 +1,15 @@
+# Dependencies
+/vendor/
+
+# Google Drive Secrets & Tokens
+/storage/credentials.json
+/storage/token.json
+/storage/cache/*
+!/storage/cache/.gitkeep
+
+# Installation Lock
+/storage/install.lock
+
+# IDE files
+.idea/
+.vscode/
